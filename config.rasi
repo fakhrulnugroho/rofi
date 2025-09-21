@@ -1,0 +1,53 @@
+/*
+ * Rofi Configuration
+ * ~/.config/rofi/config.rasi
+ */
+
+configuration {
+    /* Display settings */
+    display-drun: " Apps";
+    display-run: " Run";
+    display-window: " Windows";
+    display-ssh: " SSH";
+    display-combi: " Search";
+    
+    /* Behavior */
+    show-icons: true;
+    terminal: "i3-sensible-terminal";
+    ssh-client: "ssh";
+    ssh-command: "{terminal} -e {ssh-client} {host} [-p {port}]";
+    run-command: "{cmd}";
+    run-list-command: "";
+    run-shell-command: "{terminal} -e {cmd}";
+    
+    /* Window settings */
+    window-match-fields: "all";
+    icon-theme: "Papirus-Dark";
+    application-fallback-icon: "application-x-executable";
+    
+    /* Matching */
+    matching: "fuzzy";
+    case-sensitive: false;
+    
+    /* History and cache */
+    disable-history: false;
+    sort: false;
+    levenshtein-sort: false;
+    
+    /* Appearance */
+    font: "Fira Code 11";
+    
+    /* Modes */
+    modi: "drun,run,window,ssh,combi";
+    combi-modi: "drun,run";
+    
+    /* Keybindings */
+    kb-primary-paste: "Control+V,Shift+Insert";
+    kb-secondary-paste: "Control+v,Insert";
+    
+    /* Performance */
+    lazy-grab: false;
+    plugin-path: "/usr/lib/rofi";
+    
+    /* Theme */
+}@theme "nord.rasi"
